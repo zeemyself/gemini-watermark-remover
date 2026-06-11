@@ -1,0 +1,14 @@
+{
+  "name": "gemini-watermark-remover",
+  "version": "0.1.7",
+  "description": "Automatically removes watermarks from Gemini AI generated images",
+  "main": "userscript.user.js",
+  "scripts": {
+    "build": "node build.js",
+    "build:copy": "npm run build && pbcopy < userscript.user.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  },
+  "license": "MIT"
+}
